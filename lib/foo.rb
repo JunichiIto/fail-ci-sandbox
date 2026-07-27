@@ -2,6 +2,6 @@
 
 class Foo
   def calc(a, b)
-    a + b
+    a - b
   end
 end
